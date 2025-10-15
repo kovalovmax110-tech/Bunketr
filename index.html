@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Пропуск в Бункер — Прототип v2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Пропуск в Бункер — Прототип v2</h1>
+    <div id="hud">
+      <span>Integrity: <b id="integrity">100</b></span>
+      <span>Humanity: <b id="humanity">50</b></span>
+      <span>Пайки: <b id="coins">0</b></span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div class="left-panel">
+      <button id="btn-instruction" class="side-btn">Инструкция</button>
+      <button id="btn-quarantine" class="side-btn">Карантин</button>
+    </div>
+
+    <div class="center-panel">
+      <div class="window-arch">
+        <div id="person-window" class="person-window">
+          <div id="person-face" class="person-face">СИЛУЭТ</div>
+          <div id="person-name" class="person-name"></div>
+        </div>
+      </div>
+
+      <div class="documents-area" id="documents-area">
+        <div class="doc-slot" id="doc-passport">
+          <h3>Паспорт</h3>
+          <div class="doc-content" id="passport-content"></div>
+        </div>
+        <div class="doc-slot" id="doc-pass">
+          <h3>Пропуск</h3>
+          <div class="doc-content" id="pass-content"></div>
+        </div>
+        <div class="doc-slot" id="doc-med">
+          <h3>Справка</h3>
+          <div class="doc-content" id="med-content"></div>
+        </div>
+      </div>
+
+      <div class="actions-bar">
+        <button id="btn-accept" class="action accept">✔ Добро</button>
+        <button id="btn-deny" class="action deny">✖ Отказ</button>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="calendar" id="calendar"></div>
+      <div class="log" id="log">
+        <h3>Журнал</h3>
+        <ul id="log-list"></ul>
+      </div>
+    </div>
+  </main>
+
+<script src="main.js"></script>
+</body>
+</html>
